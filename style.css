@@ -1,0 +1,383 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#F8FAFC;
+    color:#1E293B;
+    line-height:1.7;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#0F172A;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover,
+.active{
+    color:#38BDF8;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero h2{
+    color:#2563EB;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#2563EB;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1D4ED8;
+}
+
+/* ===========================
+   TITRES
+=========================== */
+
+.page-title{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.page-title h1{
+    font-size:45px;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:50px;
+    align-items:center;
+    padding:70px 0;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:15px;
+}
+
+.about-text{
+    flex:2;
+}
+
+.about-text h2{
+    margin-bottom:20px;
+    color:#2563EB;
+}
+
+.about-text p{
+    margin-bottom:20px;
+}
+
+.about-text ul{
+    margin-left:25px;
+}
+
+/* ===========================
+   COMPETENCES
+=========================== */
+
+.skills{
+    width:90%;
+    margin:auto;
+    padding:70px 0;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.skill{
+    background:white;
+    text-align:center;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.skill i{
+    font-size:40px;
+    color:#2563EB;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   PROJETS
+=========================== */
+
+.projects{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:70px 0;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    padding:20px;
+}
+
+.card p{
+    padding:0 20px 25px;
+}
+
+/* ===========================
+   FORMULAIRE
+=========================== */
+
+.contact{
+    width:90%;
+    max-width:700px;
+    margin:auto;
+    padding:70px 0;
+}
+
+.contact h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+input,
+textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    margin-top:30px;
+    padding:15px;
+    border:none;
+    background:#2563EB;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1D4ED8;
+}
+
+#feedback{
+    margin-top:20px;
+    font-weight:bold;
+    text-align:center;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#0F172A;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* ===========================
+   TABLETTE
+=========================== */
+
+@media(max-width:992px){
+
+header{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+margin-top:20px;
+
+}
+
+.about{
+
+flex-direction:column;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+.skills-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+nav ul{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.page-title h1{
+
+font-size:32px;
+
+}
+
+.skills-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.projects{
+
+grid-template-columns:1fr;
+
+}
+
+.contact{
+
+width:95%;
+
+}
+
+}
